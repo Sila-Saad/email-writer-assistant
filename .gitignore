@@ -1,0 +1,24 @@
+# Node
+**/node_modules/
+email-writer-react/dist/
+email-writer-react/build/
+
+# Java / Maven
+email-writer-sb/target/
+
+# Environment files
+**/*.env
+**/.env.local
+
+# IDEs
+.idea/
+.vscode/
+*.iml
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Ignore local subproject READMEs if needed
+email-writer-sb/README.md
+email-writer-react/README.md
